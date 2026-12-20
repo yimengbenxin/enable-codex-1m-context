@@ -154,4 +154,4 @@ The GitHub Release contains one portable skill ZIP and a generated SHA-256 manif
 
 ## License and help
 
-Licensed under the repository's [MIT License](LICENSE). Report reproducible issues on [GitHub Issues](https://github.com/yimengbenxin/enable-codex-1m-context/issues) with the platform, Python version, exact command, sanitized JSON output, and whether the project is trusted. Do not attach credentials or private configuration files.
+New versions are distributed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), a source-available license. Earlier versions remain available under the license included with those versions. Report reproducible issues on [GitHub Issues](https://github.com/yimengbenxin/enable-codex-1m-context/issues) with the platform, Python version, exact command, sanitized JSON output, and whether the project is trusted. Do not attach credentials or private configuration files.
